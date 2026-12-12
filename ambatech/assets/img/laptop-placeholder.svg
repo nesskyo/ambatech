@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Laptop image placeholder</title>
+  <desc id="desc">An original geometric placeholder for laptop product photography.</desc>
+  <rect width="800" height="500" fill="#0A0A0A"/>
+  <rect x="155" y="70" width="490" height="310" rx="12" fill="#FFFFFF" stroke="#E60012" stroke-width="18"/>
+  <rect x="195" y="110" width="410" height="230" fill="#5A0000"/>
+  <path d="M130 390H670L730 440H70Z" fill="#E3B93C"/>
+  <rect x="290" y="410" width="220" height="18" fill="#0A0A0A"/>
+  <text x="400" y="262" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">REAL LAPTOP IMAGE</text>
+</svg>

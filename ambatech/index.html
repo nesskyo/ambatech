@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ambatech: Student Laptop Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Ambatech home">AMBATECH</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-label">Menu</span>
+        <span aria-hidden="true">≡</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#browse">Browse</a>
+        <a href="#featured">Featured</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <button class="cart-trigger" type="button" aria-label="Open heist bag" aria-controls="cart-panel" aria-expanded="false">
+        <span>Bag</span>
+        <span class="cart-count" aria-label="0 items">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="hero-kicker">Student laptop catalog</p>
+          <h1 id="hero-title">Steal the<br>Best Deal</h1>
+          <p class="hero-note">Compare practical laptops for class, coding, design, and play.</p>
+          <a class="btn" href="#catalog">Shop Now</a>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <span>AMBATECH</span>
+          <span class="hero-mark-slash"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" aria-labelledby="why-title">
+      <div class="container">
+        <h2 id="why-title" class="ransom">Why Ambatech</h2>
+        <div class="bubble-grid">
+          <article class="bubble bubble-one">
+            <span class="bubble-tag">01</span>
+            <h3>Campus budgets</h3>
+            <p>Compare options across a clear student price range.</p>
+          </article>
+          <article class="bubble bubble-two">
+            <span class="bubble-tag">02</span>
+            <h3>Specs side by side</h3>
+            <p>See RAM, storage, CPU, and category without the noise.</p>
+          </article>
+          <article class="bubble bubble-three">
+            <span class="bubble-tag">03</span>
+            <h3>Your major, your match</h3>
+            <p>Start with the workload you use every week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="browse" aria-labelledby="browse-title">
+      <div class="container">
+        <h2 id="browse-title" class="ransom">Browse by Use</h2>
+        <div class="browse-list">
+          <article class="browse-row">
+            <a class="browse-heading" href="#catalog" data-category="study">
+              <span>01</span>
+              <strong>Study</strong>
+              <small>Light, reliable, affordable</small>
+            </a>
+            <div class="browse-images" aria-label="Study laptop placeholders">
+              <img class="tilt-card tilt-left" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Study laptop placeholder">
+              <img class="tilt-card tilt-right" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Study laptop placeholder">
+              <img class="tilt-card tilt-left" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Study laptop placeholder">
+            </div>
+          </article>
+          <article class="browse-row">
+            <a class="browse-heading" href="#catalog" data-category="coding">
+              <span>02</span>
+              <strong>Coding</strong>
+              <small>Memory for builds and tools</small>
+            </a>
+            <div class="browse-images" aria-label="Coding laptop placeholders">
+              <img class="tilt-card tilt-right" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Coding laptop placeholder">
+              <img class="tilt-card tilt-left" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Coding laptop placeholder">
+              <img class="tilt-card tilt-right" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Coding laptop placeholder">
+            </div>
+          </article>
+          <article class="browse-row">
+            <a class="browse-heading" href="#catalog" data-category="design">
+              <span>03</span>
+              <strong>Design</strong>
+              <small>Space for creative workloads</small>
+            </a>
+            <div class="browse-images" aria-label="Design laptop placeholders">
+              <img class="tilt-card tilt-left" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Design laptop placeholder">
+              <img class="tilt-card tilt-right" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Design laptop placeholder">
+              <img class="tilt-card tilt-left" src="assets/img/laptop-placeholder.svg" width="800" height="500" alt="Design laptop placeholder">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 id="featured-title" class="ransom">Featured Laptop</h2>
+        <article class="featured-panel">
+          <div class="featured-frame">
+            <img id="featured-image" src="assets/img/laptop-placeholder.svg" width="800" height="500" loading="lazy" alt="Featured laptop product placeholder">
+          </div>
+          <dl class="featured-specs">
+            <div><dt>Brand</dt><dd id="featured-brand">Acer</dd></div>
+            <div><dt>CPU</dt><dd id="featured-cpu">Intel Core i5</dd></div>
+            <div><dt>RAM</dt><dd id="featured-ram">8 GB</dd></div>
+            <div><dt>Storage</dt><dd id="featured-storage">512 GB SSD</dd></div>
+            <div><dt>Price</dt><dd id="featured-price">Rp 8.500.000</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <h2 id="catalog-title" class="ransom">Laptop Catalog</h2>
+        <div class="catalog-layout">
+          <button class="filter-toggle" type="button" aria-expanded="false" aria-controls="catalog-filters">
+            Filters
+          </button>
+          <aside class="catalog-filters" id="catalog-filters" aria-label="Catalog filters">
+            <div class="filter-field">
+              <label for="catalog-search">Search</label>
+              <input id="catalog-search" type="search" placeholder="Name or brand" autocomplete="off">
+            </div>
+            <div class="filter-field">
+              <label for="catalog-brand">Brand</label>
+              <select id="catalog-brand">
+                <option value="all">All brands</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="catalog-category">Use</label>
+              <select id="catalog-category">
+                <option value="all">All uses</option>
+                <option value="study">Study</option>
+                <option value="coding">Coding</option>
+                <option value="design">Design</option>
+                <option value="gaming">Gaming</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="catalog-ram">RAM</label>
+              <select id="catalog-ram">
+                <option value="all">All RAM</option>
+                <option value="8">8 GB</option>
+                <option value="16">16 GB</option>
+                <option value="32">32 GB</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="catalog-price">Max price</label>
+              <input id="catalog-price" type="range" min="5000000" max="25000000" step="1000000" value="25000000">
+              <output id="catalog-price-output" for="catalog-price">Rp 25.000.000</output>
+            </div>
+            <button class="reset-button" id="catalog-reset" type="button">Reset filters</button>
+          </aside>
+          <div class="catalog-results">
+            <div class="catalog-toolbar">
+              <p id="catalog-count" role="status" aria-live="polite">Loading catalog.</p>
+              <div class="sort-field">
+                <label for="catalog-sort">Sort</label>
+                <select id="catalog-sort">
+                  <option value="default">Featured order</option>
+                  <option value="price-low">Price: low to high</option>
+                  <option value="price-high">Price: high to low</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+            <div id="catalog-grid" class="catalog-grid" aria-live="polite">
+              <p class="catalog-loading">Loading laptops.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 id="reviews-title" class="ransom">Student Reviews</h2>
+        <div class="review-grid">
+          <article class="review-item">
+            <div class="avatar-placeholder" aria-hidden="true">[AVATAR]</div>
+            <div>
+              <h3>[REAL STUDENT NAME]</h3>
+              <p class="bubble">A verified student review can appear here.</p>
+            </div>
+          </article>
+          <article class="review-item">
+            <div class="avatar-placeholder" aria-hidden="true">[AVATAR]</div>
+            <div>
+              <h3>[REAL STUDENT NAME]</h3>
+              <p class="bubble">A verified student review can appear here.</p>
+            </div>
+          </article>
+          <article class="review-item">
+            <div class="avatar-placeholder" aria-hidden="true">[AVATAR]</div>
+            <div>
+              <h3>[REAL STUDENT NAME]</h3>
+              <p class="bubble">A verified student review can appear here.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong class="footer-brand">AMBATECH</strong>
+          <p>Frontend assignment catalog for university students.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>[REAL CONTACT]</p>
+        </div>
+        <div>
+          <h2>Location</h2>
+          <p>[REAL LOCATION]</p>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Ambatech. Assignment project.</p>
+    </div>
+  </footer>
+
+  <div id="cart-backdrop" class="cart-backdrop" hidden></div>
+  <aside id="cart-panel" class="cart-panel" aria-label="Heist bag" aria-hidden="true" hidden></aside>
+
+  <dialog id="product-modal" aria-labelledby="product-modal-title"></dialog>
+</body>
+</html>
